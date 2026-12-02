@@ -1,0 +1,21 @@
+there are 7 step(delete this file before run)
+1. import package
+import java.sql.Statement;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+
+2. load jdbc Driver
+paste the jar file inside the lib folder
+
+3. create Connection
+connect java to mysql
+
+4. create Statement
+what the thing going to talk
+
+5.excecute the Statement
+
+6.receive output
+
+7.close the connection
